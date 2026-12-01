@@ -1,13 +1,13 @@
 # Aurevia Health & Wellness — Premium Clinic Website Showcase
 
-> **Concept Demonstration Project for Smritora Digital Agency**  
+> **Concept Demonstration Project for showcase**  
 > *A high-performance, bespoke medical website engineered for modern private clinics and boutique healthcare practices.*
 
 ---
 
 ## 🌟 Overview
 
-**Aurevia Health & Wellness** is a production-quality clinic web application designed to demonstrate Smritora's capabilities in creating premium, trustworthy, and human-centered digital experiences for high-end healthcare providers.
+**Aurevia Health & Wellness** is a production-quality clinic web application designed to demonstrate capabilities in creating premium, trustworthy, and human-centered digital experiences for high-end healthcare providers.
 
 Departing from generic, cold hospital templates, Aurevia embraces an editorial aesthetic that pairs **warm off-white foundations (`#FAF8F5`)**, **deep forest green accents (`#133527`)**, **muted sage tones (`#7A9A8B`)**, and **refined typography** to evoke serenity, discretion, and clinical excellence.
 
